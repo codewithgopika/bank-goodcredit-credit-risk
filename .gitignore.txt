@@ -1,0 +1,21 @@
+
+# Private datasets
+data/
+*.csv
+*.xlsx
+*.xls
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Saved machine learning models
+*.pkl
+*.joblib
+*.model
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
